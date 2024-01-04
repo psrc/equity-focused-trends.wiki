@@ -4,11 +4,16 @@
 
 2. Staff lead and mentor set up a brief meeting to plan the upcoming month's work.
 
+2. Send an e-mail out to all people who will be involved in the review or creation of your trend.** Copy Communications (the entire e-mail group), Charles, Craig, Brian, Carol, and Suzanne.** Here's a little template:
+
+>  Hello,
+>  I will be leading this month's trend leading with racial equity. I look forward to working with you and learning a lot this month! (and write any initial ideas or thoughts you might have, things you might need help with, timeline considerations)
+>  Warmly, your name
+
 3. Scope out your trend topic. How does this topic intersect with the work of Growth, Transportation, Equity, and other topics? Talk with experts in your trend area. If you aren't sure who to talk with, start with Carol and Suzanne. What upcoming work relates to this topic, are there any board meetings coming up or other major products that intersect? 
 
 4. Explore the latest local and national news on your topic. Read relevant academic research. Make notes. Identify key data sources. Identify what direction or angle to begin your exploration of the topic.
 
-5. If you anticipate needing non-data team members help later in the month, consider scheduling meetings to coordinate the 
 
 ## Explore data
 5. Begin exploring the available data in the topic area.
