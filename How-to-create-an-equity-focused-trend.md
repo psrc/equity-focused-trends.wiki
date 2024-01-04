@@ -4,7 +4,7 @@
 
 2. Staff lead and mentor set up a brief meeting to plan the upcoming month's work.
 
-3. Send an e-mail out to all people who will be involved in the review or creation of your trend.** Copy Communications (the entire e-mail group), Charles, Craig, Brian, Carol, and Suzanne.** Here's a little template:
+3. Send an e-mail out to all people who will be involved in the review or creation of your trend.** Copy Communications (the entire e-mail group), Charles, Craig, Brian, Carol, and Suzanne. Here's a little template:
 
 >  Hello,
 >  I will be leading this month's trend leading with racial equity. I look forward to working with you and learning a lot this month! (and write any initial ideas or thoughts you might have, things you might need help with, timeline considerations)
