@@ -1,7 +1,8 @@
 
 Month   Topic | Staff   Lead(s) | Manager/Mentor | Possible   Topics | Reviewers
 -- | -- | -- | -- | --
-Jan:   Commute Modes | Craig |   | Short and   sweet using ACS trends   https://psrcwa.shinyapps.io/acs-commute-modes/ |  
+Jan:   Commute Modes | Craig |   | Short and   sweet using ACS trends  
+ https://psrcwa.shinyapps.io/acs-commute-modes/ |  
 Feb: Black   history month/Housing | Eric | Carol | mortgage   denials more cross-cutting of other racial groups |  
 Mar: Industrial   Lands | Shaun | Carol/Liz | Environmental health, equity analysis for MICs |  
 April:   Home   deliveries, pollution, and equity | Brice |   | https://www.seattletimes.com/business/amazon/seattle-neighborhoods-near-amazon-warehouses-get-more-pollution-fewer-packages-uw-study-finds/   https://www.sciencedirect.com/science/article/pii/S0739885923001221#ack0010 |  
